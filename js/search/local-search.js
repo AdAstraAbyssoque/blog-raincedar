@@ -128,7 +128,7 @@ window.addEventListener("load", () => {
                 .replace(/<[^>]+>/g, "")
                 .toLowerCase()
             : "";
-          const dataUrl = data.url.startsWith("/") ? data.url : GLOBAL_CONFIG.root + data.url;
+          const dataUrl = data.url.startsWith("/blog-raincedar/") ? data.url : GLOBAL_CONFIG.root + data.url;
           let indexTitle = -1;
           let indexContent = -1;
           let firstOccur = -1;
@@ -232,9 +232,9 @@ window.addEventListener("load", () => {
                   const element = dataTags[i].trim();
 
                   str +=
-                    '<a class="tag-list" href="/tags/' +
+                    '<a class="tag-list" href="/blog-raincedar/tags/' +
                     element +
-                    '/" data-pjax-state="" one-link-mark="yes">#' +
+                    '/blog-raincedar/" data-pjax-state="" one-link-mark="yes">#' +
                     element +
                     "</a>";
                 }

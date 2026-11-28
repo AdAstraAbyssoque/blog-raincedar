@@ -1618,7 +1618,7 @@ document.addEventListener("DOMContentLoaded", function () {
               toRandomPost();
               break;
             case 72:
-              pjax.loadUrl("/");
+              pjax.loadUrl("/blog-raincedar/");
               break;
             case 68:
               rightSideFn.darkmode();

@@ -555,7 +555,7 @@ const anzhiyu = {
       } else if (dayCount >= 1 && dayCount <= 3) {
         result = parseInt(dayCount) + " " + GLOBAL_CONFIG.date_suffix.day;
       } else if (dayCount > 3) {
-        result = datePost.getMonth() + 1 + "/" + datePost.getDate();
+        result = datePost.getMonth() + 1 + "/blog-raincedar/" + datePost.getDate();
       } else if (hourCount >= 1) {
         result = parseInt(hourCount) + " " + GLOBAL_CONFIG.date_suffix.hour;
       } else if (minuteCount >= 1) {
@@ -756,7 +756,7 @@ const anzhiyu = {
     }
 
     // 否则重新从服务器获取数据
-    fetch("/json/music.json")
+    fetch("/blog-raincedar/json/music.json")
       .then(response => response.json())
       .then(songs => {
         const cacheData = {
@@ -841,7 +841,7 @@ const anzhiyu = {
   },
   // 获取自定义播放列表
   getCustomPlayList: function () {
-    if (!window.location.pathname.startsWith("/music/")) {
+    if (!window.location.pathname.startsWith("/blog-raincedar/music/")) {
       return;
     }
     const urlParams = new URLSearchParams(window.location.search);
@@ -890,7 +890,7 @@ const anzhiyu = {
     });
 
     function anMusicPageMenuAask() {
-      if (window.location.pathname != "/music/") {
+      if (window.location.pathname != "/blog-raincedar/music/") {
         document.getElementById("menu-mask").removeEventListener("click", anMusicPageMenuAask);
         return;
       }
@@ -973,7 +973,7 @@ const anzhiyu = {
         songs = cacheData.songs;
       } else {
         // 否则重新从服务器获取数据
-        const response = await fetch("/json/music.json");
+        const response = await fetch("/blog-raincedar/json/music.json");
         songs = await response.json();
         cacheData.timestamp = currentTime;
         cacheData.songs = songs;
@@ -1011,8 +1011,8 @@ const anzhiyu = {
       pageNumber = Number(toPageText.value);
 
     if (!isNaN(pageNumber) && pageNumber >= 1 && Number.isInteger(pageNumber)) {
-      var url = "/page/" + (pageNumber > lastPageNumber ? lastPageNumber : pageNumber) + "/";
-      toPageButton.href = pageNumber === 1 ? "/" : url;
+      var url = "/blog-raincedar/page/" + (pageNumber > lastPageNumber ? lastPageNumber : pageNumber) + "/blog-raincedar/";
+      toPageButton.href = pageNumber === 1 ? "/blog-raincedar/" : url;
     } else {
       toPageButton.href = "javascript:void(0);";
     }
@@ -1285,14 +1285,14 @@ const anzhiyu = {
     const $categoryBar = document.getElementById("category-bar");
     if (!$categoryBar) return;
 
-    if (urlinfo === "/") {
+    if (urlinfo === "/blog-raincedar/") {
       $categoryBar.querySelector("#首页").classList.add("select");
     } else {
       const pattern = /\/categories\/.*?\//;
       const patbool = pattern.test(urlinfo);
       if (!patbool) return;
 
-      const nowCategorie = urlinfo.split("/")[2];
+      const nowCategorie = urlinfo.split("/blog-raincedar/")[2];
       $categoryBar.querySelector(`#${nowCategorie}`).classList.add("select");
     }
   },

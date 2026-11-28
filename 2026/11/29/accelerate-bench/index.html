@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coding Agent 真能把整个程序跑快吗？ · 落羽杉</title>
+<link rel="canonical" href="https://adastraabyssoque.github.io/blog-raincedar/2026/11/29/accelerate-bench/">
+<style>:root{color-scheme:light dark}body{background:#f5f7f2;color:#25362b;margin:0;font:17px/1.85 system-ui,sans-serif}main{max-width:43rem;margin:auto;padding:3rem 1.4rem}a{color:#276445}h1{font-size:clamp(1.75rem,5vw,2.5rem);line-height:1.3;margin:1.2rem 0}small{opacity:.75}@media(prefers-color-scheme:dark){body{background:#18221d;color:#e7eee7}a{color:#a0dbb6}}</style></head><body>
+<main><nav><a href="/blog-raincedar/">← 落羽杉</a></nav><small>2026-11-29 · 小红书旧文改写</small><article>
+<h1 id="写了能跑的代码之后coding-agent-真能把整个程序跑快吗">写了能跑的代码之后，Coding Agent 真能把整个程序跑快吗？</h1>
+<p>跟大家分享我和朋友们做的 Accelerate Bench。起点是一个在超算比赛里很熟悉、但放进 coding agent benchmark 里不太常见的问题：给你一个能跑的科学计算程序，不指定从哪改，你能把它跑快，同时算对吗？</p>
+<p>我们把科学应用和超算竞赛里的题改成了 32 道 CPU 优化任务。每道题给现成的程序、指定工作负载、正确性要求和计时边界。Agent 自己读代码、找瓶颈、定策略，用公开测试做迭代；最终提交由独立验证器评分。题目覆盖分子模拟、流体模拟、量子计算、I/O、生物信息学和通信等场景。</p>
+<p>我觉得最有意思的是，性能优化往往不是改对一处就完了。我们重放过完全相同的一份源码：只换构建和运行设置，结果就可以从基线的 0.29× 到 2.12×。还有一处代码改动，单看可能只有 1.01×，和另一处改动搭在一起却能到 6.4×。所以我们既想问「最后快了多少」，也想问「它怎么找到值得一起改的地方」。</p>
+<p>论文 v1.1 评测了 16 个模型与 harness 的组合。两个领先组合在至少 22 道题上做到 2× 或以上；其余 14 个组合各自在 8 到 17 道题上做到。这个结果不只是比谁能交出正确代码，也看谁能在正确的前提下把速度真正拉开。这里比较的是整套 agent 配置，不是只换模型或只换 harness 的因果实验。</p>
+<ul>
+<li>项目：<a href="https://acceleratebench.com/">Accelerate Bench</a></li>
+<li>论文：<a href="https://arxiv.org/abs/2611.20882">arXiv</a></li>
+<li>代码：<a href="https://github.com/AdAstraAbyssoque/accelerate-bench">GitHub</a></li>
+<li>数据：<a href="https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench">Hugging Face</a></li>
+<li>原文：<a href="https://www.xiaohongshu.com/explore/6afc7587000000002b002d48">小红书 · 作为一作分享 AccelerateBench！</a></li>
+</ul>
+</article></main></body></html>
