@@ -1,4 +1,8 @@
 https://adastraabyssoque.github.io/blog-raincedar/2026/11/29/accelerate-bench/
+https://adastraabyssoque.github.io/blog-raincedar/2026/09/04/gpt-6-astra/
+https://adastraabyssoque.github.io/blog-raincedar/2026/10/20/or-license/
+https://adastraabyssoque.github.io/blog-raincedar/2026/05/01/sslogic-icml/
+https://adastraabyssoque.github.io/blog-raincedar/2026/06/10/benchmark-notes/
 https://adastraabyssoque.github.io/blog-raincedar/categories/index.html
 https://adastraabyssoque.github.io/blog-raincedar/json/music.json
 https://adastraabyssoque.github.io/blog-raincedar/music/index.html
@@ -21,6 +25,7 @@ https://adastraabyssoque.github.io/blog-raincedar/tags/%E7%94%9F%E6%B4%BB/
 https://adastraabyssoque.github.io/blog-raincedar/tags/%E7%A2%8E%E7%A2%8E%E5%BF%B5/
 https://adastraabyssoque.github.io/blog-raincedar/tags/%E5%9C%A8%E8%B7%AF%E4%B8%8A/
 https://adastraabyssoque.github.io/blog-raincedar/tags/AIAA-2205/
+https://adastraabyssoque.github.io/blog-raincedar/tags/%E5%B0%8F%E7%BA%A2%E4%B9%A6%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/
 https://adastraabyssoque.github.io/blog-raincedar/categories/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/
 https://adastraabyssoque.github.io/blog-raincedar/categories/%E5%A4%A7%E5%AD%A6/
 https://adastraabyssoque.github.io/blog-raincedar/categories/%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/
